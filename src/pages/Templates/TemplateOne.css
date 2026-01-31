@@ -1,0 +1,145 @@
+.template-one {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px 50px;
+  background: #fff;
+  color: #000;
+  font-family: Arial, sans-serif;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  line-height: 1.5;
+}
+
+/* Dark Mode */
+.dark .template-one {
+  background: #111;
+  color: #e0f2ff;
+  box-shadow: 0 6px 20px rgba(37,99,235,0.15);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #2563eb;
+}
+
+.dark .name {
+  color: #3b82f6;
+}
+
+.title {
+  font-size: 16px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.contact {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.contact span {
+  margin-right: 12px;
+  color: #555;
+}
+
+.dark .contact span {
+  color: #9ca3af;
+}
+
+/* Sections */
+.section-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 26px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 4px;
+  color: #000;
+}
+
+.dark .section-title {
+  color: #e0f2ff;
+  border-bottom: 1px solid #3b82f6;
+}
+
+.section-content {
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: #333;
+}
+
+.dark .section-content {
+  color: #d1d5db;
+}
+
+/* Education & Experience */
+.education-item,
+.experience-item {
+  margin-bottom: 18px;
+}
+
+.edu-degree,
+.exp-role {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.edu-institution,
+.exp-company {
+  font-size: 14px;
+  color: #444;
+}
+
+.dark .edu-institution,
+.dark .exp-company {
+  color: #9ca3af;
+}
+
+.edu-year,
+.exp-duration {
+  font-size: 12px;
+  color: #777;
+}
+
+.dark .edu-year,
+.dark .exp-duration {
+  color: #999;
+}
+
+.exp-details {
+  font-size: 14px;
+  color: #222;
+}
+
+.dark .exp-details {
+  color: #d1d5db;
+}
+
+/* Skills */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.skill {
+  font-size: 13px;
+  background: #e2e8f0;
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: #1e293b;
+}
+
+.dark .skill {
+  background: #2a2a2a;
+  color: #e0f2ff;
+}

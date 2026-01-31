@@ -1,0 +1,71 @@
+.template-three {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 50px;
+  background: #ffffff;
+  color: #000;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  transition: 0.4s ease;
+}
+
+/* Dark Mode */
+.dark .template-three {
+  background: #111;
+  color: #e0f2ff;
+  box-shadow: 0 10px 40px rgba(59, 130, 246, 0.1);
+}
+
+/* Header */
+.t3-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.t3-name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.dark .t3-name {
+  color: #3b82f6;
+}
+
+.t3-contact {
+  font-size: 14px;
+  color: #555;
+}
+
+.dark .t3-contact {
+  color: #9ca3af;
+}
+
+/* Sections */
+.t3-section {
+  margin-bottom: 30px;
+}
+
+.t3-section h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 4px;
+}
+
+.dark .t3-section h2 {
+  color: #3b82f6;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.t3-section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.dark .t3-section p {
+  color: #d1d5db;
+}

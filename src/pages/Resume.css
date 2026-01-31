@@ -1,0 +1,171 @@
+/* Container */
+.resume-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #ffffff;
+  color: #000000;
+  transition: 0.4s ease;
+}
+
+/* Dark Mode Support */
+.dark .resume-container {
+  background: #000000;
+  color: #e0f2ff;
+}
+
+/* Main Heading */
+.main-heading {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #2563eb; /* Blue */
+}
+
+.dark .main-heading {
+  color: #3b82f6;
+}
+
+/* Grid Layout */
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* Cards */
+.card {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.dark .card {
+  background: #111111;
+  box-shadow: 0 5px 15px rgba(59,130,246,0.15);
+}
+
+/* Card Headings */
+.card h2 {
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.dark .card h2 {
+  color: #3b82f6;
+}
+
+/* Labels */
+.card label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs & Textarea */
+.card input,
+.card textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.3s;
+}
+
+.card input:focus,
+.card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37,99,235,0.4);
+}
+
+.dark .card input,
+.dark .card textarea {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #e0f2ff;
+}
+
+/* Full Width Section */
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Button */
+.button-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.template-btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.template-btn:hover {
+  background: #1d4ed8;
+}
+
+.dark .template-btn {
+  background: #3b82f6;
+}
+
+.dark .template-btn:hover {
+  background: #2563eb;
+}
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.full-width {
+  grid-column: 1/-1;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.template-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: bold;
+}
+
+.template-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.template-card {
+  padding: 2rem;
+  border: 2px dashed #2563eb;
+  cursor: pointer;
+  border-radius: 8px;
+  min-width: 150px;
+  transition: all 0.3s;
+}
+.template-card:hover {
+  background-color: #2563eb;
+  color: white;
+}
